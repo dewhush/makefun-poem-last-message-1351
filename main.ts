@@ -1,27 +1,39 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-const poem = `A message I composed to my brother
-and never sent, one August evening
-while the sprinkler ticked its slow clock:
+const poem = `Brother —
 
-"I kept the hammer."
+we split Dad's tools.
+You took the truck.
+The grass has closed over the tire tracks.
 
-The grass has closed over the tire tracks
-where we split the tools on the driveway,
-your truck already loaded,
-and I have not told you that I took it —
-the one with the taped handle, the one
-our father swung at frozen bolts,
-both hands, one grunt, and the bolt gave.
+That August. The sprinkler ticked
+its slow clock over the driveway.
+Your taillights thinned to red.
 
-I wrote that sentence, deleted the rest:
-how I hung it on a nail that still smells
-of kerosene, how I reach for it
-when nothing else will hold,
-how the claw still bites a nail and pulls it clean.
+I type your name.
+Delete it.
+Type it again.
 
-The paint has worn through to the wood
-where the phone lies face-down on the porch step.`;
+The hammer hangs on its nail
+in the shed that still smells of kerosene —
+the one with the taped handle,
+polished by his palm,
+the one he swung at frozen bolts:
+both hands, one grunt,
+and the bolt gave.
+
+Some nights, when the house won't hold its shape,
+I reach for it.
+The claw bites a nail
+and pulls it clean.
+
+The phone lies face-down
+on the porch step,
+its little green light
+going out.
+
+I kept the hammer.
+`;
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', poem, 'utf8');
